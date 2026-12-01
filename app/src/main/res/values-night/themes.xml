@@ -2,6 +2,9 @@
     <!-- Base application theme. -->
     <style name="Base.Theme.VLSC_AINotes_Lab07" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <item name="colorPrimary">#90CAF9</item>
+        <item name="colorOnPrimary">#00325B</item>
+        <item name="colorPrimaryContainer">#004881</item>
+        <item name="colorOnPrimaryContainer">#D1E4FF</item>
     </style>
 </resources>

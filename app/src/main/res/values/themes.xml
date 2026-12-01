@@ -2,7 +2,10 @@
     <!-- Base application theme. -->
     <style name="Base.Theme.VLSC_AINotes_Lab07" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">#1976D2</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#BBDEFB</item>
+        <item name="colorOnPrimaryContainer">#001E3C</item>
     </style>
 
     <style name="Theme.VLSC_AINotes_Lab07" parent="Base.Theme.VLSC_AINotes_Lab07" />
