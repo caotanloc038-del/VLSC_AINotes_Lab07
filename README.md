@@ -15,3 +15,7 @@ Kotlin, Room 2.6.1, KSP, MVVM, Coroutines Flow, ViewBinding.
 ## Hướng dẫn chạy
 1. Clone repo: `git clone <url>`
 2. Mở bằng Android Studio → Sync Gradle → Run app.
+![1.jpg](screenshots/1.jpg)
+![2.jpg](screenshots/2.jpg)
+[3.jpg](screenshots/3.jpg)
+![4.jpg](screenshots/4.jpg)
